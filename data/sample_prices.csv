@@ -1,0 +1,64 @@
+date,crop_name,mandi,state,price
+2025-12-10,Wheat,Kharagpur,West Bengal,2050
+2025-12-11,Wheat,Kharagpur,West Bengal,2055
+2025-12-12,Wheat,Kharagpur,West Bengal,2060
+2025-12-13,Wheat,Kharagpur,West Bengal,2062
+2025-12-14,Wheat,Kharagpur,West Bengal,2068
+2025-12-15,Wheat,Kharagpur,West Bengal,2072
+2025-12-16,Wheat,Kharagpur,West Bengal,2075
+2025-12-17,Wheat,Kharagpur,West Bengal,2080
+2025-12-18,Wheat,Kharagpur,West Bengal,2085
+2025-12-19,Wheat,Kharagpur,West Bengal,2090
+2025-12-20,Wheat,Kharagpur,West Bengal,2095
+2025-12-21,Wheat,Kharagpur,West Bengal,2100
+2025-12-22,Wheat,Kharagpur,West Bengal,2105
+2025-12-23,Wheat,Kharagpur,West Bengal,2110
+2025-12-24,Wheat,Kharagpur,West Bengal,2115
+2025-12-25,Wheat,Kharagpur,West Bengal,2120
+2025-12-26,Wheat,Kharagpur,West Bengal,2125
+2025-12-27,Wheat,Kharagpur,West Bengal,2130
+2025-12-28,Wheat,Kharagpur,West Bengal,2135
+2025-12-29,Wheat,Kharagpur,West Bengal,2140
+2025-12-10,Rice,Raipur,Chhattisgarh,1800
+2025-12-11,Rice,Raipur,Chhattisgarh,1803
+2025-12-12,Rice,Raipur,Chhattisgarh,1808
+2025-12-13,Rice,Raipur,Chhattisgarh,1810
+2025-12-14,Rice,Raipur,Chhattisgarh,1815
+2025-12-15,Rice,Raipur,Chhattisgarh,1820
+2025-12-16,Rice,Raipur,Chhattisgarh,1824
+2025-12-17,Rice,Raipur,Chhattisgarh,1828
+2025-12-18,Rice,Raipur,Chhattisgarh,1830
+2025-12-19,Rice,Raipur,Chhattisgarh,1835
+2025-12-20,Rice,Raipur,Chhattisgarh,1838
+2025-12-21,Rice,Raipur,Chhattisgarh,1840
+2025-12-22,Rice,Raipur,Chhattisgarh,1842
+2025-12-23,Rice,Raipur,Chhattisgarh,1845
+2025-12-24,Rice,Raipur,Chhattisgarh,1848
+2025-12-25,Rice,Raipur,Chhattisgarh,1850
+2025-12-26,Rice,Raipur,Chhattisgarh,1855
+2025-12-27,Rice,Raipur,Chhattisgarh,1858
+2025-12-28,Rice,Raipur,Chhattisgarh,1860
+2025-12-29,Rice,Raipur,Chhattisgarh,1865
+2025-12-10,Maize,Nizamabad,Telangana,1500
+2025-12-11,Maize,Nizamabad,Telangana,1510
+2025-12-12,Maize,Nizamabad,Telangana,1520
+2025-12-13,Maize,Nizamabad,Telangana,1530
+2025-12-14,Maize,Nizamabad,Telangana,1540
+2025-12-10,Onion,Nashik,Maharashtra,2500
+2025-12-11,Onion,Nashik,Maharashtra,2550
+2025-12-12,Onion,Nashik,Maharashtra,2600
+2025-12-10,Potato,Kanpur,Uttar Pradesh,1500
+2025-12-11,Potato,Kanpur,Uttar Pradesh,1520
+2025-12-12,Potato,Kanpur,Uttar Pradesh,1540
+2025-12-10,Tomato,Bengaluru,Karnataka,2200
+2025-12-11,Tomato,Bengaluru,Karnataka,2250
+2025-12-12,Tomato,Bengaluru,Karnataka,2300
+2025-12-10,Cotton,Akola,Maharashtra,5800
+2025-12-11,Cotton,Akola,Maharashtra,5900
+2025-12-12,Cotton,Akola,Maharashtra,6000
+2025-12-10,Soybean,Indore,Madhya Pradesh,4300
+2025-12-11,Soybean,Indore,Madhya Pradesh,4350
+2025-12-12,Soybean,Indore,Madhya Pradesh,4400
+2025-12-10,Sugarcane,Meerut,Uttar Pradesh,320
+2025-12-11,Sugarcane,Meerut,Uttar Pradesh,325
+2025-12-12,Sugarcane,Meerut,Uttar Pradesh,330

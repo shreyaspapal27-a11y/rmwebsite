@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.card {
+  @apply bg-white shadow-lg rounded-xl p-4 border border-gray-100;
+}
+
+body {
+  background-image:
+    linear-gradient(rgba(0,0,0,0.15), rgba(0,0,0,0.15)),
+    url('./assets/farming-bg.svg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+}
+.dark body {
+  background-image:
+    linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+    url('./assets/farming-bg.svg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.dark .card {
+  @apply bg-gray-800 border border-gray-700 text-gray-100;
+}
+
+.dark input,
+.dark select,
+.dark textarea {
+  @apply bg-gray-700 text-gray-100 border border-gray-600;
+}
+
+.dark label {
+  @apply text-gray-300;
+}
+
+.dark .text-gray-500 {
+  @apply text-gray-300;
+}
